@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: nyc_311_raw
+    database: "{{ env_var('DBT_ENV_CUSTOM_ENV_PROJECT', target.project) }}"
+    schema: nyc_311_raw
+    tables:
+      - name: 311_service_requests_raw

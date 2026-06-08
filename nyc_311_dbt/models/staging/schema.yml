@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: stg_311_service_requests
+    description: "Staging model for NYC 311 Service Requests"
+    columns:
+      - name: request_id
+        description: "The unique identifier of the 311 request"
+        tests:
+          - unique
+          - not_null
